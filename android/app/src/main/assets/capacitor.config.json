@@ -1,0 +1,8 @@
+{
+	"appId": "co.darwinparra.gestion",
+	"appName": "Darwin Parra",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}
